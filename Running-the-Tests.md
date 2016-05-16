@@ -1,1 +1,10 @@
-These tests use the [TestEasy](https://github.com/Microsoft/TestEasy) UI framework for doing automated UI testing on the WebJobs SDK Dashboard. 
+These tests use the [TestEasy](https://github.com/Microsoft/TestEasy) UI framework for doing automated UI testing on the WebJobs SDK Dashboard. The tests are designed to run a test app using the latest WebJobs SDK to generate output, and verify that the Dashboard produces the expected output.
+
+To run the tests locally, you must do the following setup:
+
+* Set the following app settings or environment variables
+  * DashboardSiteExtensionLocation - point this to to the full file path to the **unzipped** Dashboard site extension
+  * StorageAccount - set this to the Azure Storage account you want to use for the tests
+  * ServiceBusAccount - set this to the ServiceBus account you want to use for the tests
+  * TestBrowser - set this to **IE**. It is recommended that you use IE for the tests.
+
