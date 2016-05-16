@@ -1,5 +1,6 @@
 These tests use the [TestEasy](https://github.com/Microsoft/TestEasy) UI framework for doing automated UI testing on the WebJobs SDK Dashboard. The tests are designed to run a test app using the latest WebJobs SDK to generate output, and verify that the Dashboard produces the expected output.
 
+### Setup
 To run the tests locally, you must do the following setup:
 
 * Set the following app settings or environment variables
