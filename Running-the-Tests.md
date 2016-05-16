@@ -7,6 +7,6 @@ To run the tests locally, you must do the following setup:
   * **StorageAccount** - set this to the Azure Storage account you want to use for the tests
   * **ServiceBusAccount** - set this to the ServiceBus account you want to use for the tests
   * **TestBrowser** - set this to **IE**. It is recommended that you use IE for the tests
-  * **TestEasySupportPath** - set this to the full path to the TestEasy support files
+  * **TestEasySupportPath** - set this to the full path to the TestEasy support files. Details on how to get these support files can be found in the [TestEasy](https://github.com/Microsoft/TestEasy) documentation. At a minimum, you'll need the `default.config` and `IEDriverServer.exe' files.
 * Make sure your **AzureWebJobsStorage** and **AzureWebJobsDashboard** settings are empty
 
