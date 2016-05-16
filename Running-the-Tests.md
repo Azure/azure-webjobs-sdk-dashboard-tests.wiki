@@ -1,7 +1,7 @@
 These tests use the [TestEasy](https://github.com/Microsoft/TestEasy) UI framework for doing automated UI testing on the WebJobs SDK Dashboard. The tests are designed to run a test app using the last released WebJobs SDK to generate output, and verify that the Dashboard produces the expected output. The tests will open the browser and click around in the Dashboard UI and perform verifications. The goal of the tests is to verify that the Dashboard package under test doesn't have any regressions. 
 
 ### Setup
-To run the tests locally, you must do the following setup:
+To run the tests locally, you must perform the following setup:
 
 * Set the following app settings or environment variables
   * **DashboardSiteExtensionLocation** - point this to to the full file path to the **unzipped** Dashboard site extension. You can get this from the WebJobs SDK build.
