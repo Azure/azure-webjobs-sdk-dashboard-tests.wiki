@@ -11,3 +11,5 @@ To run the tests locally, you must do the following setup:
   * **TestEasySupportPath** - set this to the full path to the TestEasy support files. Details on how to get these support files can be found in the [TestEasy](https://github.com/Microsoft/TestEasy) documentation. At a minimum, you'll need the `default.config` and `IEDriverServer.exe' files.
 * Make sure your **AzureWebJobsStorage** and **AzureWebJobsDashboard** settings are empty
 
+Once the above is set up, you can run the tests in VS using xUnit. Being UI tests, they can sometimes be flaky. From time to time you'll get a few failures, that will succeed on rerun.
+
