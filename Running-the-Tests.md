@@ -7,7 +7,7 @@ To run the tests locally, you must perform the following setup:
   * **DashboardSiteExtensionLocation** - point this to to the full file path to the **unzipped** Dashboard site extension. You can get this from the WebJobs SDK build.
   * **StorageAccount** - set this to the Azure Storage account you want to use for the tests
   * **ServiceBusAccount** - set this to the ServiceBus account you want to use for the tests
-  * **TestBrowser** - set this to **IE**. It is recommended that you use IE for the tests
+  * **TestBrowser** - set this to **IE**. It is recommended that you use IE for the tests. Also, make sure the zoom level on IE is set to the default 100%, otherwise the tests will fail.
   * **TestEasySupportPath** - set this to the full path to the TestEasy support files. Details on how to get these support files can be found in the [TestEasy](https://github.com/Microsoft/TestEasy) documentation. At a minimum, you'll need the `default.config` and `IEDriverServer.exe' files.
 * Make sure your **AzureWebJobsStorage** and **AzureWebJobsDashboard** settings are empty
 
