@@ -11,7 +11,7 @@ To run the tests locally, you must perform the following setup:
   * **TestEasySupportPath** - set this to the full path to the TestEasy support files. Details on how to get these support files can be found in the [TestEasy](https://github.com/Microsoft/TestEasy) documentation. At a minimum, you'll need the `default.config` and `IEDriverServer.exe' files.
 * Make sure your **AzureWebJobsStorage** and **AzureWebJobsDashboard** settings are empty
 
-Once the above is set up, you can run the tests in VS using xUnit. Being UI tests, they can sometimes be flaky. From time to time you'll get a few failures, that will succeed on rerun.
+Once the above is set up, you can run the tests in VS using xUnit. **You must be running VS in Administrator mode** - otherwise TestEasy won't be able to create test server instances in IIS Express. Being UI tests, they can sometimes be flaky. From time to time you'll get a few failures, that will succeed on rerun.
 
 ### Permutations
 The default mode of the tests run the **latest Dashboard** against the **last released SDK** (the latest version on Nuget). This setup allows you to verify that any Dashboard changes you've made continue to work for deployed WebJobs.
